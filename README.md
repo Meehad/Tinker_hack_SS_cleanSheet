@@ -1,7 +1,3 @@
-Here is your cheat sheet converted into a clean, scannable Markdown format. I’ve added bold headers, a structured table, and code blocks to make it easy to read during a hackathon.
-
----
-
 # 🚀 Tink Her Hack: Deployment & Git Cheat Sheet
 
 **Welcome, Tinker!** This guide will help you move your code from your laptop to the world.
@@ -95,7 +91,3 @@ Open your terminal inside your project folder:
 ### 💡 Pro-Tip for the Hackathon
 
 > **"Done is better than perfect."** Get a single `index.html` file live on a URL in the first 2 hours. Once the link works, keep adding features!
-
----
-
-**Would you like me to generate a simple "Coming Soon" HTML/CSS template to help you get that first link live?**
